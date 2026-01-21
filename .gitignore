@@ -1,0 +1,12 @@
+# Ignore datasets
+data/
+preprocessed/
+BraTS2021_Training_Data.tar
+
+# Ignore trained models & weights
+*.keras
+*.h5
+
+# Ignore cache
+__pycache__/
+.ipynb_checkpoints/
